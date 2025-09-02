@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>HTML Fundamentos - Azul & Preto</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #000, #0d0d0d, #1a1a1a);
+        color: #00aaff;
+        text-align: center;
+    }
+
+    h1, h2, h3, h4 {
+        margin: 20px 0;
+        font-weight: 900;
+    }
+
+    h1 { font-size: 3em; color: #00ffff; }
+    h2 { font-size: 2.5em; color: #3399ff; }
+    h3 { font-size: 2em; color: #66ccff; }
+    h4 { font-size: 1.8em; color: #99ddff; }
+
+    p {
+        max-width: 800px;
+        margin: 15px auto;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+
+    a {
+        color: #000;
+        text-decoration: none;
+        padding: 10px 20px;
+        background: #00aaff;
+        border-radius: 10px;
+        font-weight: bold;
+        display: inline-block;
+        margin-top: 10px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    a:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,170,255,0.5);
+    }
+
+    /* === Cards === */
+    .card-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin: 40px 0;
+    }
+
+    .card {
+        width: 300px;       /* mesma largura da imagem */
+        height: 300px;      /* mesma altura da imagem */
+        background: linear-gradient(135deg, #002233, #003366);
+        border-radius: 20px;
+        padding: 20px;
+        box-sizing: border-box;
+        color: #00aaff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        transition: transform 0.3s, box-shadow 0.3s;
+        text-align: center;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 25px rgba(0,170,255,0.5);
+    }
+
+    /* === Imagens === */
+    .img-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+    }
+
+  .img-container img {
+    width: 300px;       /* largura menor */
+    height: 291px;      /* altura menor */
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s, box-shadow 0.3s; }
+
+    .img-container img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 12px 25px rgba(0,170,255,0.5);
+    }
+
+  
+
+
+    
+    
+</style>
+</head>
+<body>
+
+    
+
+    <!-- Hero Section -->
+<header class="hero">
+  <h1>🌐 HTML Fundamentos</h1>
+  <h2>Aprenda de Forma Visual</h2>
+  
+
+
+
+<!-- Cards -->
+<div class="card-container">
+    <div class="card">
+        <h2>HTML</h2>
+        <p>Aprenda HTML básico e estrutura de páginas.</p>
+        <a href="html.html">Saber Mais</a>
+    </div>
+    <div class="card">
+        <h2>CSS</h2>
+        <p>Aprenda a estilizar páginas com CSS moderno.</p>
+        <a href="css.html">Saber Mais</a>
+    </div>
+    <div class="card">
+        <h2>JAVA</h2>
+        <p>Introdução à programação e interatividade com JS.</p>
+        <a href="js.html">Saber Mais</a>
+    </div>
+</div>
+
+<!-- Links como cards -->
+<div class="card-container">
+    <a href="https://www.google.com" target="_blank" class="card" style="background: transparent; border: 3px solid #00aaff;">
+        Google
+    </a>
+    <a href="https://www.linkedin.com/in/gabrielrochaads/" target="_blank" class="card" style="background: transparent; border: 3px solid #00aaff;">
+        LinkedIn
+    </a>
+    <a href="https://github.com/GabrielCreates" target="_blank" class="card" style="background: transparent; border: 3px solid #00aaff;">
+        GitHub
+    </a>
+</div>
+
+<!-- Imagens correspondentes aos cards -->
+<div class="img-container">
+    <img src="2.png" alt="HTML">
+    <img src="4.png" alt="CSS">
+    <img src="1.png" alt="JavaScript">
+
+    
+</div>
+
+
+
+
+
+
+</body>
+</html>
